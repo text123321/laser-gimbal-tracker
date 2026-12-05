@@ -1,0 +1,8 @@
+id: a4_1
+name: A4_1
+version: 1.0.0
+author: PI
+icon: ''
+desc: A4纸
+files:
+  - A4.py
